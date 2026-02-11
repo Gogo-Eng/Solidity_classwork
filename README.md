@@ -11,3 +11,5 @@ REPORT_GAS=true npx hardhat test
 npx hardhat node
 npx hardhat ignition deploy ./ignition/modules/Lock.ts
 ```
+Smart contract address for celo testnet on Hardhat development:
+0x8853870BC6DD6ed10427cb6d9B283A187EeE41B1

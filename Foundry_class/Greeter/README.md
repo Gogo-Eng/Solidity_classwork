@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ## Foundry
 
 **Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
@@ -79,3 +78,6 @@ npx hardhat node
 npx hardhat ignition deploy ./ignition/modules/Lock.ts
 >>>>>>> 5dcd75f605b39fa5116054da7d483eaf47d94980
 ```
+
+Smart contract address for celo testnet on Foundry development:
+0x387d942e0772bf0a41511523fb197ae914f34d5d
